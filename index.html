@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="saveBtn">Save Data</button>
+</body>
+<script>
+  const scriptURL = "https://script.google.com/macros/s/AKfycbxBVZkNrcRYHHMaVG7y-RkGsObAA2oXsi0c4zFyvUTu4XvBJioyDxzKL3nA_2Bhnycp/exec"; // paste your Web App URL here
+
+  document.getElementById("saveBtn").addEventListener("click", () => {
+    const payload = { name: "John Doe", score: 95 };
+
+    fetch("https://script.google.com/macros/s/AKfycbxBVZkNrcRYHHMaVG7y-RkGsObAA2oXsi0c4zFyvUTu4XvBJioyDxzKL3nA_2Bhnycp/exec")
+  .then(res => res.json())
+  .then(data => console.log(data));
+
+</script>
+
+
+</html>
